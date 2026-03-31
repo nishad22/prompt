@@ -30,8 +30,7 @@ public class AssistantConfig {
         vectorStore.add(List.of(
                 new Document("Spring AI is a framework for building AI applications with Spring Boot."),
                 new Document("Advisors in Spring AI are used to process chat requests and responses."),
-                new Document(
-                        "The QuestionAnswerAdvisor provides RAG capabilities by adding context from a VectorStore."),
+                new Document("The QuestionAnswerAdvisor provides RAG capabilities by adding context from a VectorStore."),
                 new Document("VoltRetail is a leading electronics and apparel retailer.")));
 
         return vectorStore;
